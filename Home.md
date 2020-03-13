@@ -1,4 +1,4 @@
-# Welcome to the WSO2 API Manager Tooling collection wiki !!
+# Welcome to the WSO2 API Manager Tooling Developer wiki !!
 
 ## Table of contents - API Controller
 
