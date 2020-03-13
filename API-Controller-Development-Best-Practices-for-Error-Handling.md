@@ -11,5 +11,5 @@
 * `utils.HandleErrorAndContinue`: When the program can continue but it needs to print the error.
 
 3. Mind the streams: 
-* stdout is for output
-* stderr is for messages (not only error messages, but also other info messages)
+* stdout is only for the actual output of the command
+* stderr is for messages (not only error messages but also other info messages)
