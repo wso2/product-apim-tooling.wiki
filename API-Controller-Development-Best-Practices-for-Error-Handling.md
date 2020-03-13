@@ -5,7 +5,11 @@
 * `utils.Logln`: Provide verbose logs. Will be printed only when --verbose mode is enabled.
 * `utils.Logf`: Same as above, except it prints formatted logs
 
-In error cases:
+**In error cases:**
 
 * `utils.HandleErrorAndExit`: When the program cannot continue and it needs to exist after printing the error.
 * `utils.HandleErrorAndContinue`: When the program can continue but it needs to print the error.
+
+3. Mind the streams: 
+* stdout is for output
+* stderr is for messages (not only error messages, but also other info messages)
