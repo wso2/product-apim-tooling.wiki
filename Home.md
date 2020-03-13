@@ -2,4 +2,4 @@
 
 ## Table of contents - API Controller
 
-[Best practices for output and error handling](https://github.com/wso2/product-apim-tooling/wiki/API-Controller-Development-Best-Practices-for-Error-Handling)
+1. [Best practices for output and error handling](https://github.com/wso2/product-apim-tooling/wiki/API-Controller-Development-Best-Practices-for-Error-Handling)
